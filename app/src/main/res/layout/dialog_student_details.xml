@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:layout_margin="16dp"
+    android:background="@drawable/glass_card_bg">
+
+    <TextView
+        android:id="@+id/detailName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#004D40"
+        android:text="Name"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/detailEmail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        android:textColor="#00695C"
+        android:text="Email: "
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/detailContact"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        android:textColor="#00695C"
+        android:text="Contact: "
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/detailGender"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        android:textColor="#00695C"
+        android:text="Gender: "
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/detailBirthplace"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        android:textColor="#00695C"
+        android:text="Birthplace: "
+        android:layout_marginBottom="24dp"/>
+
+    <Button
+        android:id="@+id/btnClose"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Close"
+        android:backgroundTint="#00BFA5"
+        android:textColor="@color/white"/>
+
+</LinearLayout>
